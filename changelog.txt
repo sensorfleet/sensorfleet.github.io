@@ -9,7 +9,7 @@ See User Manual (https://docs.sensorfleet.com) for details on release channels a
 *** CHANNELS ***
 
 Supported current releases:
-* release-26.1: version 26.1.4
+* release-26.1: version 26.1.5
 * release-26.1-staging: version 26.1.5
 * release-2.9: version 2.9.13
 * release-2.9-staging: version 2.9.13
@@ -29,7 +29,7 @@ Unsupported old releases:
 
 *** CHANGELOG ***
 
-26.1.5: staging 2026-11-23
+26.1.5: staging 2026-11-23, stable 2026-12-01
 
 - Bug fixes:
   [SEN-2231] - UI, MessageBroker: redact TOTP secrets and SAML private key written to the configuration audit log
