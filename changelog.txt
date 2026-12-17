@@ -10,7 +10,7 @@ See User Manual (https://docs.sensorfleet.com) for details on release channels a
 
 Supported current releases:
 * release-26.1: version 26.1.5
-* release-26.1-staging: version 26.1.5
+* release-26.1-staging: version 26.1.6
 * release-2.9: version 2.9.13
 * release-2.9-staging: version 2.9.13
 
@@ -28,6 +28,11 @@ Unsupported old releases:
 * release-2.3: version 2.3.12
 
 *** CHANGELOG ***
+
+26.1.6: staging 2026-12-17
+
+- Bug fixes:
+  [SEN-2392] - Suricata Instrument: Update Suricata 8.0.9
 
 26.1.5: staging 2026-11-23, stable 2026-12-01
 
